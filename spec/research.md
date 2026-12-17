@@ -13,7 +13,7 @@
   Note: the rules page text says "Don't submit before official start time which 8 AM PT on October 25" — confusing wording; the confirmed deadline above stands. Re-verify on the Devpost page the day before submitting.
   Sources: https://ieee-climatechain-hack.devpost.com/rules (read 2026-10-08); Devpost AI category listing (recent crawl 2026-10-08)
 - **Solo:** explicitly allowed — "Form a team or participate individually."
-  Source: event page (read 2026-10-08). Pintu registered solo as pintu544 on 2026-10-08.
+  Source: event page (read 2026-10-08). the maintainer registered solo as pintu544 on 2026-10-08.
 - **Prizes:** $3,000 cash — 1st $1,500, 2nd $1,000, 3rd $500. Plus IEEE Certificate of Merit (top 3), Certificate of Participation (10), Senior Member nomination (5).
   Source: event page (read 2026-10-08)
 - **Participants:** 607 (Devpost listing, recent crawl 2026-10-08).

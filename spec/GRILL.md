@@ -5,7 +5,7 @@
 > Nothing important stays ambiguous when implementation starts. (Grilled 2026-10-08.)
 
 ## Q1 — Completion evidence
-<!-- The ONE demo/check that proves the build works. What will Pintu see or click? -->
+<!-- The ONE demo/check that proves the build works. What will the maintainer see or click? -->
 
 **Answer:** The 4-beat demo, recorded as the 3–5 min video: (1) dashboard lists credits with trust verdicts; (2) open a flagged credit → deterministic findings + AI plain-English explanation; (3) click "Anchor verification" → transaction mines on Polygon Amoy → tx hash + AmoyScan link displayed; (4) attempt to anchor the same credit twice / retire an already-retired credit → system rejects with the existing on-chain record shown. If those four beats play end-to-end on the live deployment, the build works.
 

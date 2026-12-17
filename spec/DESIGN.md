@@ -33,8 +33,8 @@ Browser (React + Vite + Tailwind, hosted on Vercel) talks REST to an Express API
 - Decision: Deterministic engine decides, LLM only explains — Rationale: verdicts must be reproducible and auditable; an LLM in the decision path makes results unjudgeable (rejected: LLM-as-verifier).
 - Decision: Synthetic fixtures modeled on Verra VCS schema as the primary dataset — Rationale: public registry endpoints exist but are unofficial/ToU-constrained and can't back a deterministic live demo; fixtures guarantee the 4 beats always play (rejected: live-scraping registries — fragile inside a 17-day solo build; marked as stretch).
 - Decision: Minimal registry contract (~60 lines), all business logic off-chain — Rationale: the contract is a tamper-evident anchor, not a computer; keeps the first-Solidity-contract risk tiny (rejected: putting verification logic on-chain — gas, complexity, and audit surface for no demo benefit).
-- Decision: Hardhat + ethers v6 — Rationale: standard, TypeScript-friendly, matches Pintu's stack (rejected: Foundry — excellent but a new toolchain for a one-contract job).
-- Decision: Monorepo, Postgres on Render — Rationale: Pintu's proven deploy path (CivicLens/TasteRoute run the same shape); one repo for a solo sprint (rejected: Supabase/SQLite — unneeded novelty / deploy parity loss).
+- Decision: Hardhat + ethers v6 — Rationale: standard, TypeScript-friendly, matches the maintainer's stack (rejected: Foundry — excellent but a new toolchain for a one-contract job).
+- Decision: Monorepo, Postgres on Render — Rationale: the maintainer's proven deploy path (CivicLens/TasteRoute run the same shape); one repo for a solo sprint (rejected: Supabase/SQLite — unneeded novelty / deploy parity loss).
 
 ## Risks
 

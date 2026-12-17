@@ -53,11 +53,11 @@
 - [ ] T-3.3: UI polish + responsive + empty states
       Done means: explanations render inline on the credit page, insights panel on the dashboard; checked at 390px and 1440px with no horizontal overflow; before/after screenshots captured for visible changes.
       Unblocks: T-3.4
-- [ ] T-3.4: Demo video script + recording (Pintu records)
+- [ ] T-3.4: Demo video script + recording (the maintainer records)
       Done means: script follows the 4-beat plan (GRILL Q1) in 3–5 min; video uploaded (YouTube unlisted) and link verified playable.
       Unblocks: T-3.5
 - [ ] T-3.5: Devpost submission draft prepared (NOT submitted)
-      Done means: draft contains track alignment statement, problem/solution description, video link, public repo link, and the AmoyScan contract link; deadline re-verified on the Devpost page (7:30 PM IST Oct 25 confirmed 2026-10-08 — recheck day-before). Actual submission happens after Pintu's review, never by the agent alone.
+      Done means: draft contains track alignment statement, problem/solution description, video link, public repo link, and the AmoyScan contract link; deadline re-verified on the Devpost page (7:30 PM IST Oct 25 confirmed 2026-10-08 — recheck day-before). Actual submission happens after the maintainer's review, never by the agent alone.
 
 ## Stretch (only if slices 1–3 are done with days to spare)
 
